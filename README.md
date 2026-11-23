@@ -60,7 +60,7 @@ flowchart TD
 | Lenguaje | Python 3.11+ |
 | Web/API | FastAPI + Uvicorn, Jinja2, Bootstrap 5 |
 | Captura | FFmpeg (H.264/H.265) vía `asyncio.create_subprocess_exec` |
-| Config | python-dotenv + Pydantic/Pydantic-Settings |
+| Config | python-dotenv + Pydantic |
 | Frontend | Bootstrap 5 + jsTree (explorador de grabaciones) |
 | Testing | pytest + pytest-asyncio |
 
@@ -202,7 +202,7 @@ pip install -r requirements.txt
 pytest tests/ -v
 ```
 
-GitHub Actions (`.github/workflows/ci.yml`) sobre Python 3.11: lint con ruff y suite pytest.
+GitHub Actions (`.github/workflows/ci.yml`) sobre Python 3.11: instala `requirements.txt`, lint con ruff y suite pytest.
 
 ## Roadmap
 
